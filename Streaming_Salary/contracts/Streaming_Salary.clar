@@ -231,7 +231,6 @@
     (ok true)
   )
 )
-
 (define-public (extend-stream (stream-id uint) (additional-duration uint))
   (let
     (
