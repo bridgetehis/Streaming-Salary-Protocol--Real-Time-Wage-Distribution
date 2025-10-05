@@ -80,7 +80,6 @@
     err-not-found
   )
 )
-
 (define-read-only (get-stream-status (stream-id uint) (current-time uint))
   (match (map-get? streams stream-id)
     stream
