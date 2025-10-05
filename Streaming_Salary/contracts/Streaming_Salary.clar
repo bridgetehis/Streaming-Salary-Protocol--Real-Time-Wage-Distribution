@@ -56,7 +56,6 @@
 (define-read-only (get-employer-streams (employer principal))
   (default-to (list) (map-get? employer-stream-ids employer))
 )
-
 (define-read-only (calculate-withdrawable (stream-id uint) (current-time uint))
   (match (map-get? streams stream-id)
     stream
