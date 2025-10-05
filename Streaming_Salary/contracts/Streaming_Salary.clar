@@ -209,7 +209,6 @@
     })
   )
 )
-
 (define-public (top-up-stream (stream-id uint) (additional-amount uint))
   (let
     (
