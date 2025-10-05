@@ -172,7 +172,6 @@
     (ok available-amount)
   )
 )
-
 (define-public (cancel-stream (stream-id uint) (current-time uint))
   (let
     (
